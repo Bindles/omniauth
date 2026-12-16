@@ -25,8 +25,6 @@ Not on crates.io yet. Use a git dependency:
 omniauth = { git = "https://github.com/Bindles/omniauth" }
 ```
 
-Not on crates.io yet. Use a path dependency:
-
 Zero dependencies.
 
 ## Quick start
