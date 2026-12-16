@@ -1,0 +1,13 @@
+[package]
+name = "omniauth"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+authors = ["Bindles"]
+description = "OmniAuth-shaped multi-provider authentication core: strategy registry, state and nonce checks, callback parsing."
+repository = "https://github.com/Bindles/omniauth"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/omniauth"
+readme = "README.md"
+keywords = ["rustports", "rust", "rails"]
+categories = ["development-tools"]
